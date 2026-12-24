@@ -21,11 +21,9 @@ int main(void) {
     int *arr = NULL;
     size_t size = 0;
 
-    // 1. Push to an empty array
     arr = push(arr, size, 10);
     size++;
 
-    // 2. Push negative number and zero
     arr = push(arr, size, -5);
     size++;
 
